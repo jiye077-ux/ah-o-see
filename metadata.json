@@ -1,0 +1,6 @@
+{
+  "name": "DAY SWITCH",
+  "description": "기분, 예산, 시간, 환경에 맞춰 오늘의 선택을 가볍게 전환해 주는 파스텔 데일리 결정 도우미",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
